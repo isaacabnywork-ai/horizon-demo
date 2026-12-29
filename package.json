@@ -1,0 +1,12 @@
+{
+  "name": "maris-horizon-ocean-energy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Ocean Energy & Maritime Decarbonisation Website with WordPress-inspired Admin CMS",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
