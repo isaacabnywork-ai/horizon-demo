@@ -1417,3 +1417,15 @@ textarea::placeholder {
   gap: 1rem;
   text-align: left;
 }
+
+.hero-title {
+  max-width: 1120px !important;
+}
+.hero-line-nowrap {
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .hero-line-nowrap {
+    white-space: normal;
+  }
+}
