@@ -1441,3 +1441,23 @@ textarea::placeholder {
     margin-inline: auto;
   }
 }
+
+/* Restyle Powered by ABNY Web badge to match site palette */
+.abny-badge {
+  background: #FFD93D !important;
+  border: 1.5px solid #239C56 !important;
+  box-shadow: 0 4px 12px rgba(102, 45, 144, 0.12) !important;
+}
+.abny-badge .abny-text {
+  color: #662D90 !important;
+}
+.abny-badge .abny-link {
+  color: #239C56 !important;
+}
+.abny-badge .abny-link:hover {
+  color: #662D90 !important;
+}
+.abny-badge .abny-dot {
+  background: #239C56 !important;
+  box-shadow: 0 0 0 3px rgba(35, 156, 86, 0.2) !important;
+}
