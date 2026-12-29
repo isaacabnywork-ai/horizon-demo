@@ -373,6 +373,45 @@
           }
         });
       }
+
+      // Header active tab scroll-spy + click sync
+      const navLinks = Array.from(document.querySelectorAll('.primary-nav a[href^="#"]'));
+      const sections = [
+        { id: 'top', el: document.getElementById('section-hero') },
+        { id: 'about', el: document.getElementById('about') },
+        { id: 'technologies', el: document.getElementById('technologies') },
+        { id: 'contact', el: document.getElementById('contact') }
+      ].filter((s) => s.el);
+
+      function setActiveNav(id) {
+        navLinks.forEach((link) => {
+          link.classList.toggle('is-active', link.getAttribute('href') === '#' + id);
+        });
+      }
+
+      function updateActiveOnScroll() {
+        const scrollY = window.scrollY;
+        if (scrollY < 180) {
+          setActiveNav('top');
+          return;
+        }
+        const marker = scrollY + 180;
+        let current = 'top';
+        sections.forEach((sec) => {
+          if (sec.el.offsetTop <= marker) current = sec.id;
+        });
+        setActiveNav(current);
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          const targetId = link.getAttribute('href').replace('#', '');
+          setActiveNav(targetId);
+        });
+      });
+
+      window.addEventListener('scroll', updateActiveOnScroll, { passive: true });
+      updateActiveOnScroll();
     })();
   </script>
 </body>
