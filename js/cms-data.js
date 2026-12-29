@@ -44,7 +44,7 @@
     },
     hero: {
       eyebrow: 'Global Maritime Energy Transition',
-      title: 'Charting the course to a net-zero ocean horizon',
+      title: 'Smarter energy. Lower fuel. Profitable shipping.',
       subtitle: 'Delivering smart energy solutions, real-world pilots, and commercially viable vessel efficiency technologies that curb global warming while strengthening maritime profitability.',
       primaryCtaLabel: 'Explore Initiatives',
       primaryCtaHref: '#initiatives',
