@@ -1429,3 +1429,15 @@ textarea::placeholder {
     white-space: normal;
   }
 }
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .footer-bottom .abny-badge {
+    margin-inline: auto;
+  }
+}
